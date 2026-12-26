@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-25T21:52:40.413Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T20:41:50.697Z",
   "dayIndex": 89,
-  "cycleDay": 19,
+  "cycleDay": 20,
   "phase": "黄体期",
   "weight": 59,
   "targets": {
@@ -13,17 +13,9 @@
     "note": ""
   },
   "training": {
-    "title": "动感单车 · 稳定",
-    "note": null,
-    "items": [
-      {
-        "name": "动感单车",
-        "emoji": "🚴",
-        "detail": "30-40 分钟",
-        "weight": "中低阻力",
-        "tips": "强度调到“能说话但微喘”"
-      }
-    ]
+    "title": "休息日：散步 20-30 分钟 + 拉伸",
+    "note": "休息日：散步 20-30 分钟 + 拉伸",
+    "items": []
   },
   "meal": {
     "day": "Day C",
