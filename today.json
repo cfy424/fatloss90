@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-30T22:41:53.905Z",
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T22:32:13.870Z",
   "dayIndex": 89,
-  "cycleDay": 24,
+  "cycleDay": 25,
   "phase": "黄体期",
   "weight": 59,
   "targets": {
@@ -13,15 +13,15 @@
     "note": "黄体期稍加"
   },
   "training": {
-    "title": "动感单车 · 间歇",
+    "title": "动感单车 · 稳定",
     "note": null,
     "items": [
       {
-        "name": "动感单车间歇",
+        "name": "动感单车",
         "emoji": "🚴",
-        "detail": "约 30 分钟",
-        "weight": "热身5min + 6-8轮（冲刺1min/恢复2min）+ 放松5min",
-        "tips": "冲刺用八成力，恢复期轻松踩"
+        "detail": "30-40 分钟",
+        "weight": "中低阻力",
+        "tips": "强度调到“能说话但微喘”"
       }
     ]
   },
